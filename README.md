@@ -13,6 +13,6 @@ merged in vllm, GB10 ones first:
 - [#58149](https://github.com/vllm-project/vllm/pull/58149) ModelState max_model_len
 - 6 more small fixes (config, openai api, reasoning parsers)
 
-open right now: [#70823](https://github.com/vllm-project/vllm/pull/70823) Humming for NVFP4 W4A16 on GB10 (prefill -38 %), [#70622](https://github.com/vllm-project/vllm/pull/70622) VLLM_DISABLED_KERNELS fix for NVFP4 W4A16
+open right now: [#71093](https://github.com/vllm-project/vllm/pull/71093) Humming for gpt-oss MXFP4 MoE on SM12x (prefill -12 %), [flashinfer#10166](https://github.com/flashinfer-ai/flashinfer/pull/10166) SM120 FP8 FMHA on GB10 (approved), [#70823](https://github.com/vllm-project/vllm/pull/70823) Humming for NVFP4 W4A16 on GB10 (prefill -38 %), [#70622](https://github.com/vllm-project/vllm/pull/70622) VLLM_DISABLED_KERNELS fix for NVFP4 W4A16
 
 test scripts and results from the box: [gb10-vllm-notes](https://github.com/hclsys/gb10-vllm-notes)
